@@ -1,0 +1,17 @@
+name = "advent-of-proofs"
+version = "0.1.0"
+defaultTargets = ["advent-of-proofs"]
+
+[[lean_lib]]
+name = "AdventOfProofs"
+
+[[lean_exe]]
+name = "advent-of-proofs"
+root = "Main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[leanOptions]
+autoImplicit = false
